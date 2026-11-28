@@ -9,3 +9,6 @@ nav .navdrop{position:relative}nav .navdrop summary{cursor:pointer;list-style:no
 
 /* Dropdown visibility and stacking */
 header{position:relative;z-index:1000;overflow:visible}nav{overflow:visible}nav .navdrop[open]>.navpanel{display:block;visibility:visible;opacity:1;pointer-events:auto}nav .navdrop:not([open])>.navpanel{display:none}nav .navdrop>summary{display:flex;align-items:center;gap:5px;padding:8px 0;cursor:pointer}nav .navpanel{z-index:1100}
+
+/* Native dropdowns: no JavaScript required */
+header nav .navdrop{position:relative;overflow:visible}header nav .navdrop[open]>.navpanel{display:block!important;visibility:visible!important;opacity:1!important}header nav .navdrop>summary{cursor:pointer;pointer-events:auto}header nav .navdrop:not([open])>.navpanel{display:none!important}@media(min-width:1101px){header nav .navdrop:hover>.navpanel,header nav .navdrop:focus-within>.navpanel{display:block!important;visibility:visible!important;opacity:1!important}}.retreat-hero-photo img{width:100%;height:auto;max-height:none;object-fit:cover}
