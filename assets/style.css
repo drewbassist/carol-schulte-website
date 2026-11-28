@@ -15,3 +15,7 @@ header nav .navdrop{position:relative;overflow:visible}header nav .navdrop[open]
 
 /* Responsive and accessibility audit */
 img{max-width:100%}figure{min-width:0}main,section,article,nav,footer{min-width:0}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #a73542;outline-offset:4px}footer a:focus-visible{outline-color:white}.skip:focus{z-index:2000;color:#242a27;padding:12px}p,li,a{overflow-wrap:break-word}.hero img,.commercial-hero img,.cards img,.feature img,.home-editorial-band img{object-fit:contain;height:auto;max-height:560px}.home-editorial-band img{object-fit:contain!important} @media(max-width:1100px){#menu{min-height:44px;min-width:64px}nav a{display:block;padding:10px 0;min-height:44px}nav{gap:4px}} @media(max-width:560px){h1{font-size:clamp(36px,10vw,56px)}h2{font-size:clamp(30px,8vw,42px)}h3{font-size:26px}.hero,.commercial-hero{min-height:0}.hero img,.commercial-hero img{height:auto;max-height:480px}.lead{font-size:18px}header{padding:16px 6%;gap:10px}.brand{font-size:19px}footer{padding:40px 6%;gap:24px}.button,.navcta{max-width:100%;white-space:normal}.media-archive a{min-width:0}.hero-type{padding:8%}}
+
+/* Keep the global navigation visible while scrolling. */
+body > header{position:sticky;top:0;z-index:1000;background:#faf8f3}
+body > header nav.open{max-height:70vh;overflow-y:auto}
