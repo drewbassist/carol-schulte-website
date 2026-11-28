@@ -1,0 +1,1 @@
+const m=document.querySelector('#menu');m.onclick=()=>{const o=document.querySelector('#nav').classList.toggle('open');m.setAttribute('aria-expanded',o)};const s=document.querySelector('#search');if(s)s.oninput=()=>document.querySelectorAll('#posts article').forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(s.value.toLowerCase()));
