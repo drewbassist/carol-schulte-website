@@ -1,2 +1,3 @@
-# Carol Schulte concept
-Static Vercel prototype. 282 original article links. No live payment or CRM forms. Proposed offerings require approval. Public repo: confirm permission before publishing original photography. Noindex is not access protection.
+# Carol Schulte website demonstration
+
+Business architecture: Community, Learning, Experiences, Coaching. Supporting resources and Brave Beyond. All prices CAD and illustrative. Inquiry links use email; no checkout, membership platform or registration backend is connected. Retreat venue and dates unconfirmed. Static website, deploy root to Vercel. Noindex retained.
